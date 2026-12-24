@@ -146,4 +146,3 @@ function selectPayment(id) {
   });
   
   
-  
